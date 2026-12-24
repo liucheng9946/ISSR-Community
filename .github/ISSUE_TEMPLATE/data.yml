@@ -1,0 +1,43 @@
+name: Structural response data
+description: Submit external records for review by ISSR maintainers
+title: "[Data] "
+labels: ["Submitted"]
+body:
+  - type: markdown
+    attributes:
+      value: This submission and all attachments will be public. Remove sensitive information.
+  - type: textarea
+    id: source
+    attributes:
+      label: Data source, attribution and redistribution terms
+      description: Include a citation or source identifier and license or permission details.
+    validations:
+      required: true
+  - type: textarea
+    id: conditions
+    attributes:
+      label: Scenario, scale and methods
+      description: Describe geometry, material, loading, prototype, case identifiers and response acquisition.
+    validations:
+      required: true
+  - type: textarea
+    id: records
+    attributes:
+      label: Files and SHA-256
+      description: Attach a small ZIP or link a persistent public archive. Include units, channels, coordinates and checksums.
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: Validation and limitations
+      description: Identify computed, measured or predicted records and describe checks and known limitations.
+    validations:
+      required: true
+  - type: checkboxes
+    id: permission
+    attributes:
+      label: Permission
+      options:
+        - label: I am authorized to share these files publicly under the stated terms and have removed sensitive information.
+          required: true
