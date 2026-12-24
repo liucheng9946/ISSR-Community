@@ -5,12 +5,12 @@ labels: ["Submitted"]
 body:
   - type: markdown
     attributes:
-      value: This submission and all attachments will be public. Remove sensitive information.
+      value: This submission and all attachments will be public. Read the [contribution agreement](https://github.com/liucheng9946/ISSR-Community/blob/main/CONTRIBUTING.md) before uploading.
   - type: textarea
     id: source
     attributes:
       label: Data source, attribution and redistribution terms
-      description: Include a citation or source identifier and license or permission details.
+      description: Identify creators, attribution names, rights holders, source, modifications and permission details.
     validations:
       required: true
   - type: textarea
@@ -39,5 +39,11 @@ body:
     attributes:
       label: Permission
       options:
-        - label: I am authorized to share these files publicly under the stated terms and have removed sensitive information.
+        - label: I own the submitted material or have permission to license it under the contribution agreement.
+          required: true
+        - label: I license the submitted data and supporting documentation under CC BY-NC 4.0. Commercial use requires separate authorization.
+          required: true
+        - label: I authorize the ISSR Research Team to validate, standardize, integrate and redistribute these records in future official releases under CC BY-NC 4.0 with attribution.
+          required: true
+        - label: I have described provenance and acquisition accurately and removed confidential and unauthorized material.
           required: true
